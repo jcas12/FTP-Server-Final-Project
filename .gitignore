@@ -1,0 +1,9 @@
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore the generated server environment and mock files
+server_root/
+
+# Ignore any files downloaded by the client during testing
+downloaded_*
